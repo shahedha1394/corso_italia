@@ -69,7 +69,7 @@ Les étudiants palestiniens postulent comme tous les étudiants venant de l'ext�
 - **Votre diplôme :** le Tawjihi ou votre diplôme universitaire, avec une attestation CIMEA ou une *Dichiarazione di valore*, et une traduction certifiée en italien.
 - **Langue :** B2 en italien pour les formations en italien, ou B2 en anglais pour les formations en anglais.
 - **Argent :** vous devez prouver **10 179,85 € par an**, plus environ 500 € pour le vol de retour. Les relevés bancaires doivent couvrir les six derniers mois. Une bourse ou un garant en Italie comptent aussi. L'argent liquide et les biens immobiliers ne comptent pas.
-- **Date limite :** demandez le visa avant le **30 novembre 2026** pour 2026/27, et avant le **31 octobre 2027** pour 2027/28.
+- **Date limite :** demandez le visa avant le **31 octobre 2027** pour 2027/28 (la date limite 2026/27 était le 30 novembre 2026).
 - **Frais :** la Palestine **ne figure pas** sur la liste 2026 des pays particulièrement pauvres (décret ministériel 176/2026). Il faut donc en général un *ISEE parificato* (voir [coûts](../costs/)), ou vous payez le montant fixe que l'université prévoit pour votre pays.
 - **Bourses du gouvernement italien (MAECI) :** les étudiants de Palestine peuvent postuler sur le portail Study in Italy. L'appel 2026/27 a fermé le 26 mars 2026.
 

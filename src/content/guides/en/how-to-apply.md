@@ -62,7 +62,7 @@ Being admitted by the university does **not** guarantee a visa, and a visa does 
 
 With your validated pre-application, apply at the Italian embassy or consulate in your country of residence for a **type D study visa** ("Immatricolazione Università").
 
-- Deadline for the academic year 2026/2027: **30 November 2026**. For 2027/2028: **31 October 2027**. Universities can set earlier deadlines.
+- Deadline for the academic year 2027/2028: **31 October 2027** (the 2026/2027 deadline closed on 30 November 2026). Universities can set earlier deadlines.
 - You must show **€10,179.85 per year** of legal, traceable funds, suitable accommodation in Italy and health insurance. See [How much it costs](../costs/).
 
 Read the [study visa guide](../visa/) for the full checklist.

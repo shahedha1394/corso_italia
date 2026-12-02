@@ -33,7 +33,7 @@ You can apply for the visa only after your **pre-enrolment on [Universitaly](htt
 ## 3. Where and when to apply
 
 - **Where:** at the Italian embassy or consulate in the country where you live. Many embassies take appointments through [Prenot@mi](https://prenotami.esteri.it); some use an external visa centre. Your embassy's website says which. You can check which documents you need, and find your embassy, on the official [Visa for Italy](https://vistoperitalia.esteri.it) website.
-- **When:** for 2026/2027, by **30 November 2026**; for 2027/2028, by **31 October 2027**. Your university may set an earlier date.
+- **When:** for 2027/2028, by **31 October 2027** (the 2026/2027 deadline closed on 30 November 2026). Your university may set an earlier date.
 - **Apply early.** Appointments can be hard to get, and you need time to collect documents and translations.
 - Since 11 January 2025, your **fingerprints** are taken when you apply for a national visa.
 

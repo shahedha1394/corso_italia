@@ -63,7 +63,7 @@ We use the 2026/27 call of the University of Tuscia as the main example. Other u
 
 ## 5. When the calls open
 
-There is no national date. Last year's calls closed from January (SISSA, Luiss) to September, and some universities have two or three rounds: the Politecnico di Torino's second round closes on 16 November 2026 and its third on 15 February 2027. Our [list by university](../phd/) shows the dates for each university we checked, and which calls are still open.
+There is no national date. Last year's calls closed from January (SISSA, Luiss) to September, and some universities have two or three rounds: the Politecnico di Torino's second round closed on 16 November 2026 and its third closes on 15 February 2027. Our [list by university](../phd/) shows the dates for each university we checked, and which calls are still open.
 
 To find calls:
 - the PhD page of each university (look for *Dottorato di ricerca* or *Bando*);
