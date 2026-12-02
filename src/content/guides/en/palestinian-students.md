@@ -69,7 +69,7 @@ Palestinian students apply like any other student from outside the European Unio
 - **Your diploma:** the Tawjihi or your degree, with a CIMEA attestation or a *Dichiarazione di valore*, and a certified Italian translation.
 - **Language:** B2 in Italian for Italian-taught programmes, or B2 in English for English-taught programmes.
 - **Money:** you must show **€10,179.85 a year**, plus about €500 for the return flight. Bank statements must cover the last six months. A scholarship or a guarantor in Italy also counts. Cash and property do not.
-- **Deadline:** apply for the visa by **30 November 2026** for 2026/27, and by **31 October 2027** for 2027/28.
+- **Deadline:** apply for the visa by **31 October 2027** for 2027/28 (the 2026/27 deadline closed on 30 November 2026).
 - **Fees:** Palestine is **not** on the 2026 list of particularly poor countries (Ministerial Decree 176/2026). So you usually need an *ISEE parificato* (see [costs](../costs/)), or you pay the fixed fee the university sets for your country.
 - **Italian Government scholarships (MAECI):** students from Palestine can apply on the Study in Italy portal. The 2026/27 call closed on 26 March 2026.
 

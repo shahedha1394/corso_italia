@@ -33,7 +33,7 @@ Vous ne pouvez demander le visa qu'après la **validation de votre préinscripti
 ## 3. Où et quand faire la demande
 
 - **Où :** à l'ambassade ou au consulat d'Italie du pays où vous vivez. Beaucoup d'ambassades donnent les rendez-vous via [Prenot@mi](https://prenotami.esteri.it) ; certaines passent par un centre de visas externe. Le site de votre ambassade l'indique. Vous pouvez vérifier les documents nécessaires et trouver votre ambassade sur le site officiel [Visa pour l'Italie](https://vistoperitalia.esteri.it).
-- **Quand :** pour 2026/2027, au plus tard le **30 novembre 2026** ; pour 2027/2028, au plus tard le **31 octobre 2027**. Votre université peut fixer une date antérieure.
+- **Quand :** pour 2027/2028, au plus tard le **31 octobre 2027** (la date limite 2026/2027 était le 30 novembre 2026). Votre université peut fixer une date antérieure.
 - **Faites-la tôt.** Les rendez-vous peuvent être difficiles à obtenir, et il faut du temps pour réunir les documents et les traductions.
 - Depuis le 11 janvier 2025, vos **empreintes digitales** sont relevées lors de la demande de visa national.
 

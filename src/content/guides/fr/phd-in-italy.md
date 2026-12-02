@@ -63,7 +63,7 @@ Nous prenons comme exemple principal l'appel 2026/27 de l'Université de la Tusc
 
 ## 5. Quand les appels ouvrent
 
-Il n'y a pas de date nationale. L'année dernière, les appels ont fermé entre janvier (SISSA, Luiss) et septembre, et certaines universités ont deux ou trois sessions : la deuxième session du Politecnico di Torino ferme le 16 novembre 2026 et la troisième le 15 février 2027. Notre [liste par université](../phd/) donne les dates de chaque université vérifiée, et les appels encore ouverts.
+Il n'y a pas de date nationale. L'année dernière, les appels ont fermé entre janvier (SISSA, Luiss) et septembre, et certaines universités ont deux ou trois sessions : la deuxième session du Politecnico di Torino a fermé le 16 novembre 2026 et la troisième ferme le 15 février 2027. Notre [liste par université](../phd/) donne les dates de chaque université vérifiée, et les appels encore ouverts.
 
 Pour trouver les appels :
 - la page doctorat de chaque université (cherchez *Dottorato di ricerca* ou *Bando*) ;

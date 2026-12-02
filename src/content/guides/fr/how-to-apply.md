@@ -62,7 +62,7 @@ Beaucoup d'universités vous demandent de postuler d'abord sur **leur propre por
 
 Une fois votre préinscription validée, faites votre demande auprès de l'ambassade ou du consulat d'Italie de votre pays de résidence pour un **visa d'études de type D** (« Immatricolazione Università »).
 
-- Date limite pour l'année universitaire 2026/2027 : **30 novembre 2026**. Pour 2027/2028 : **31 octobre 2027**. Les universités peuvent fixer des dates limites antérieures.
+- Date limite pour l'année universitaire 2027/2028 : **31 octobre 2027** (celle de 2026/2027 était le 30 novembre 2026). Les universités peuvent fixer des dates limites antérieures.
 - Vous devez justifier de **10 179,85 € par an** de fonds légaux et traçables, d'un logement adapté en Italie et d'une assurance santé. Voir [Combien ça coûte](../costs/).
 
 Lisez le [guide du visa d'études](../visa/) pour la liste complète.
