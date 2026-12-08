@@ -1,0 +1,20 @@
+name:
+  en: "Padua International Excellence Scholarship"
+  ar: "منحة التميّز الدولية في جامعة بادوفا"
+  fr: "Bourse Padua International Excellence"
+provider: "University of Padua"
+type: university
+region: veneto
+description:
+  en: "Up to 73 scholarships for 2027/28: €8,000 gross a year, paid in two instalments of €4,000, plus exemption from university fees (you still pay the regional fee and the revenue stamp). Up to 2 years for a master's, up to 3 years for a bachelor's or single-cycle degree. There is no separate application: applying to an eligible English-taught programme enters you in the selection, which is based on academic merit. The scholarship can be withdrawn if you earn fewer than 20 CFU by 30 November of the following year."
+  ar: "حتى 73 منحة للعام 2027/28: 8,000 يورو إجمالي في السنة تُدفع على قسطين كل منهما 4,000 يورو، مع إعفاء من رسوم الجامعة (تبقى الضريبة الإقليمية وطابع الإيرادات على الطالب). مدتها حتى سنتين للماجستير وحتى 3 سنوات للبكالوريوس أو الشهادة ذات الدورة الواحدة. لا يوجد طلب منفصل: التقديم إلى برنامج مؤهل باللغة الإنجليزية يُدخلك تلقائيًا في الاختيار، الذي يعتمد على التفوق الأكاديمي. يمكن سحب المنحة إذا حصلت على أقل من 20 ساعة معتمدة ⁦CFU⁩ قبل 30 تشرين الثاني من السنة التالية."
+  fr: "Jusqu'à 73 bourses pour 2027/28 : 8 000 € bruts par an, versés en deux tranches de 4 000 €, plus l'exonération des frais d'université (il reste à payer la taxe régionale et le timbre fiscal). Jusqu'à 2 ans pour un master, jusqu'à 3 ans pour une licence ou un cycle unique. Pas de candidature séparée : postuler à une formation éligible en anglais vous inscrit à la sélection, fondée sur le mérite académique. La bourse peut être retirée si vous obtenez moins de 20 CFU avant le 30 novembre de l'année suivante."
+eligibility:
+  en: "Students without Italian citizenship (dual citizens can apply) who are not resident in Italy when they apply, with a foreign school diploma (bachelor's) or foreign degree (master's), applying to an English-taught programme. Mainly awarded in the first call (closed on 15 November 2026); in the second call (until 1 March 2027) only in exceptional cases."
+  ar: "الطلاب الذين لا يحملون الجنسية الإيطالية (يحق لمزدوجي الجنسية التقديم) وغير المقيمين في إيطاليا عند التقديم، ولديهم شهادة ثانوية أجنبية للبكالوريوس أو شهادة جامعية أجنبية للماجستير، ويتقدمون إلى برنامج باللغة الإنجليزية. تُمنح أساسًا في الدعوة الأولى التي أُغلقت في 15 تشرين الثاني 2026، وفي الدعوة الثانية حتى 1 آذار 2027 في حالات استثنائية فقط."
+  fr: "Étudiants sans nationalité italienne (les binationaux peuvent postuler), non résidents en Italie au moment de la candidature, avec un diplôme de fin d'études secondaires étranger (licence) ou un diplôme universitaire étranger (master), qui postulent à une formation en anglais. Surtout attribuée au premier appel (clos le 15 novembre 2026) ; au deuxième appel (jusqu'au 1er mars 2027) seulement dans des cas exceptionnels."
+url: https://www.unipd.it/en/padua-international-excellence-scholarship-programme
+sources:
+  - label: "University of Padua: how to apply and calls for 2027/28"
+    url: https://www.unipd.it/en/studiare-inglese-come-fare-domanda
+last_checked: 2026-12-08

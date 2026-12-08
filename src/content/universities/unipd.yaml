@@ -15,14 +15,14 @@ description:
   en: "Founded in 1222. A public university covering almost every field, with its main campus in Padua and other sites mostly in the Veneto region."
   ar: "تأسست عام 1222. جامعة حكومية تغطي معظم المجالات، مقرها الرئيسي في بادوفا ولها مواقع أخرى أغلبها في منطقة فينيتو."
   fr: "Fondée en 1222. Une université publique qui couvre presque tous les domaines, avec son campus principal à Padoue et d'autres sites surtout en Vénétie."
-last_checked: 2026-10-28
+last_checked: 2026-12-08
 fees:
   min: 930
   max: 2990
   basis: country
   year: "2026/27"
   url: https://www.unipd.it/en/tuition-fees
-  last_checked: 2026-11-01
+  last_checked: 2026-12-08
 phd:
   cycle: 42
   page: "https://www.unipd.it/dottorati-42-ciclo"
@@ -31,4 +31,4 @@ phd:
   scholarship: 17443
   scholarship_max: 18643
   remote_interview: "yes"
-  last_checked: 2026-11-02
+  last_checked: 2026-12-08
