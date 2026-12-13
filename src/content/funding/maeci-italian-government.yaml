@@ -5,9 +5,9 @@ name:
 provider: "Italian Ministry of Foreign Affairs"
 type: government
 description:
-  en: "Scholarships from the Italian Ministry of Foreign Affairs for foreign students studying in Italy. Applications are made only through the Study in Italy portal. The 2026/27 call closed on 26 March 2026."
-  ar: "منح من وزارة الخارجية الإيطالية للطلاب الأجانب الذين يدرسون في إيطاليا. يتم التقديم فقط عبر بوابة Study in Italy. أُغلق باب التقديم لعام 2026/27 في 26 مارس 2026."
-  fr: "Bourses du ministère italien des Affaires étrangères pour les étudiants étrangers qui étudient en Italie. Les candidatures se font uniquement sur le portail Study in Italy. L'appel 2026/27 a été clôturé le 26 mars 2026."
+  en: "Scholarships from the Italian Ministry of Foreign Affairs for foreign students studying in Italy: €10,800 for 9 months (2026/27 call), plus health insurance. Applications are made only through the Study in Italy portal. The window is short: the 2026/27 call opened in mid-March 2026 and closed on 26 March 2026; the 2025/26 call ran from April to 16 May 2025. The 2027/28 call has not been announced yet, so prepare your documents and language certificate now."
+  ar: "منح من وزارة الخارجية الإيطالية للطلاب الأجانب الذين يدرسون في إيطاليا: 10,800 يورو لمدة 9 أشهر (إعلان 2026/27)، مع تأمين صحي. يتم التقديم فقط عبر بوابة ⁦Study in Italy⁩. مدة التقديم قصيرة: إعلان 2026/27 فُتح في منتصف آذار/مارس 2026 وأُغلق في 26 آذار/مارس 2026، وإعلان 2025/26 كان من نيسان/أبريل حتى 16 أيار/مايو 2025. إعلان 2027/28 لم يُعلن بعد، فجهّز وثائقك وشهادة اللغة من الآن."
+  fr: "Bourses du ministère italien des Affaires étrangères pour les étudiants étrangers qui étudient en Italie : 10 800 € pour 9 mois (appel 2026/27), avec une assurance santé. Les candidatures se font uniquement sur le portail Study in Italy. La fenêtre est courte : l'appel 2026/27 a ouvert mi-mars 2026 et fermé le 26 mars 2026 ; celui de 2025/26 allait d'avril au 16 mai 2025. L'appel 2027/28 n'est pas encore annoncé : préparez dès maintenant vos documents et votre certificat de langue."
 eligibility:
   en: "Foreign citizens, selected by citizenship (you apply for one country only). Not for people who study or have studied in Italy: at a secondary school, a university or AFAM institution, or a foreign university based in Italy (renewals excepted). Age at the deadline: up to 28 for master's and AFAM courses, 30 for a PhD, 40 for research. Language: B2 in Italian or English, depending on the course (not needed for a PhD or research). University bachelor's degrees are not covered."
   ar: "المواطنون الأجانب، والاختيار حسب الجنسية (تقدّم لبلد واحد فقط). لا يحق التقديم لمن يدرس أو درس في إيطاليا: في مدرسة ثانوية، أو جامعة أو معهد ⁦AFAM⁩، أو جامعة أجنبية لها فرع في إيطاليا (إلا لتجديد المنحة). العمر عند آخر موعد للتقديم: حتى 28 سنة للماجستير و⁦AFAM⁩، و30 للدكتوراه، و40 للبحث. اللغة: مستوى ⁦B2⁩ بالإيطالية أو الإنجليزية حسب البرنامج (لا تُطلب للدكتوراه والبحث). لا تشمل بكالوريوس الجامعات."
@@ -18,4 +18,6 @@ sources:
     url: https://ambabuja.esteri.it/en/news/dall_ambasciata/2026/03/borse-di-studio-per-la-a-2026-2027-offerte-dal-governo-italiano-a-studenti-stranieri/
   - label: "MAECI call 2026/27, art. 2 (copy published by the Italian Cultural Institute in Madrid)"
     url: https://iicmadrid.esteri.it/wp-content/uploads/2026/03/BANDO-BORSE-2026-2027.pdf
-last_checked: 2026-11-08
+  - label: "MAECI call 2025/26 (copy published by the Embassy of Italy in Yerevan)"
+    url: https://ambjerevan.esteri.it/wp-content/uploads/2025/04/All.-1-1-Bando-25-26-ITA-1.pdf
+last_checked: 2026-12-13

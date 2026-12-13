@@ -4,7 +4,7 @@ description: "Regional DSU scholarships, Italian government scholarships, univer
 section: study
 order: 20
 draft: false
-lastChecked: 2026-11-08
+lastChecked: 2026-12-13
 sources:
   - label: "Study in Italy (Ministry of Foreign Affairs)"
     url: https://studyinitaly.esteri.it
@@ -16,6 +16,8 @@ sources:
     url: https://ambabuja.esteri.it/en/news/dall_ambasciata/2026/03/borse-di-studio-per-la-a-2026-2027-offerte-dal-governo-italiano-a-studenti-stranieri/
   - label: "MAECI scholarships call 2026/2027 (copy published by the Italian Cultural Institute in Madrid)"
     url: https://iicmadrid.esteri.it/wp-content/uploads/2026/03/BANDO-BORSE-2026-2027.pdf
+  - label: "MAECI call 2025/2026 (copy published by the Embassy of Italy in Yerevan)"
+    url: https://ambjerevan.esteri.it/wp-content/uploads/2025/04/All.-1-1-Bando-25-26-ITA-1.pdf
   - label: "DiSCo Lazio: right-to-study call 2026/2027 (art. 9, payment)"
     url: https://laziodisco.it/wp-content/uploads/2026/07/BANDO-DIRITTO-ALLO-STUDIO-26-27-con-EC.pdf
   - label: "ER.GO: DSU benefits call 2026/2027 (art. 3, payment)"
@@ -69,6 +71,18 @@ Who can apply, according to the 2026/2027 call:
 - **Age at the deadline:** up to 28 for master's and AFAM courses, 30 for a PhD, 40 for research.
 - **Language:** B2 in Italian or English, depending on the course. Not needed for a PhD or research.
 - University **bachelor's degrees are not covered**.
+
+**What it pays (2026/2027 call):** €10,800 for 9 months (1 November to 31 July), paid in three instalments, plus health insurance for the grant period. Intensive Italian language courses (Italofonia): €3,600 for 3 months. Some universities also waive tuition fees for winners; ask yours. Regional taxes are always due.
+
+**When it opens:** the date changes every year and the window is short. The 2025/2026 call was published in April 2025 and closed on 16 May 2025. The 2026/2027 call was published in mid-March 2026 and closed on 26 March 2026, about two weeks later. The 2027/2028 call had not been announced when we last checked (13 December 2026).
+
+**Prepare now**, so you can apply within days of the announcement:
+
+- A valid passport.
+- Your degree certificate, if you already have it.
+- A B2 certificate in the language of your course (Italian or English). This takes the longest to get.
+- A shortlist of master's programmes. For a PhD you need an admission letter from the university; for research, an invitation letter from a tutor and a project proposal.
+- Shortlisted candidates are invited to an interview, so be ready to explain your study plan.
 
 The ministry also runs **Invest Your Talent in Italy**, for citizens of 23 countries (including Egypt and Tunisia) who live there permanently, born in 2000 or later: €10,800 for 9 months. It is not for people already studying at an Italian university or who hold an Italian degree. See the [scholarships directory](../scholarships/).
 

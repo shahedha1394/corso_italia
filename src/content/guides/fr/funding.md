@@ -4,7 +4,7 @@ description: "Bourses régionales DSU, bourses du gouvernement italien, exonéra
 section: study
 order: 20
 draft: false
-lastChecked: 2026-11-08
+lastChecked: 2026-12-13
 sources:
   - label: "Study in Italy (ministère des Affaires étrangères)"
     url: https://studyinitaly.esteri.it
@@ -16,6 +16,8 @@ sources:
     url: https://ambabuja.esteri.it/en/news/dall_ambasciata/2026/03/borse-di-studio-per-la-a-2026-2027-offerte-dal-governo-italiano-a-studenti-stranieri/
   - label: "Bourses MAECI 2026/2027 : appel (copie publiée par l'Institut culturel italien de Madrid)"
     url: https://iicmadrid.esteri.it/wp-content/uploads/2026/03/BANDO-BORSE-2026-2027.pdf
+  - label: "Appel MAECI 2025/2026 (copie publiée par l'ambassade d'Italie à Erevan)"
+    url: https://ambjerevan.esteri.it/wp-content/uploads/2025/04/All.-1-1-Bando-25-26-ITA-1.pdf
   - label: "DiSCo Lazio : appel droit aux études 2026/2027 (art. 9, paiement)"
     url: https://laziodisco.it/wp-content/uploads/2026/07/BANDO-DIRITTO-ALLO-STUDIO-26-27-con-EC.pdf
   - label: "ER.GO : appel bourses DSU 2026/2027 (art. 3, paiement)"
@@ -69,6 +71,18 @@ Qui peut postuler, selon l'appel 2026/2027 :
 - **Âge à la date limite :** jusqu'à 28 ans pour le master et l'AFAM, 30 ans pour le doctorat, 40 ans pour la recherche.
 - **Langue :** B2 en italien ou en anglais selon le cours. Pas exigé pour le doctorat ni la recherche.
 - La **licence universitaire n'est pas couverte**.
+
+**Montant (appel 2026/2027) :** 10 800 € pour 9 mois (du 1er novembre au 31 juillet), versés en trois fois, avec une assurance santé pendant la bourse. Cours intensifs de langue italienne (Italofonia) : 3 600 € pour 3 mois. Certaines universités exonèrent aussi les lauréats des frais d'inscription ; renseignez-vous. La taxe régionale reste toujours due.
+
+**Quand l'appel ouvre :** la date change chaque année et la fenêtre est courte. L'appel 2025/2026 a été publié en avril 2025 et clôturé le 16 mai 2025. L'appel 2026/2027 a été publié mi-mars 2026 et clôturé le 26 mars 2026, environ deux semaines plus tard. L'appel 2027/2028 n'était pas encore annoncé lors de notre dernière vérification (13 décembre 2026).
+
+**Préparez-vous dès maintenant** pour pouvoir postuler quelques jours après l'annonce :
+
+- Un passeport valide.
+- Votre diplôme, si vous l'avez déjà.
+- Un certificat B2 dans la langue du cours (italien ou anglais). C'est le plus long à obtenir.
+- Une courte liste de masters. Pour un doctorat, il faut une lettre d'admission de l'université ; pour la recherche, une lettre d'invitation d'un tuteur et un projet.
+- Les candidats présélectionnés passent un entretien : soyez prêt à expliquer votre projet d'études.
 
 Le ministère gère aussi **Invest Your Talent in Italy**, pour les citoyens de 23 pays (dont l'Égypte et la Tunisie) qui y résident de façon permanente, nés en 2000 ou après : 10 800 € pour 9 mois. Pas pour ceux qui étudient déjà dans une université italienne ou qui ont un diplôme italien. Voir le [répertoire des bourses](../scholarships/).
 
