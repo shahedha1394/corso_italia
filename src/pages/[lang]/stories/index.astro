@@ -63,13 +63,15 @@ const pastItems = await withUni(past);
     )}
   </section>
 
-  <section class="container section">
-    <div class="card share-card">
-      <h2>{t('stories.share.title')}</h2>
-      <p>{t('stories.share.text')}</p>
-      <p><SignupButton lang={lang} href={forms.shareStory} label={t('stories.share.cta')} /></p>
-    </div>
-  </section>
+  {forms.shareStory && (
+    <section class="container section">
+      <div class="card share-card">
+        <h2>{t('stories.share.title')}</h2>
+        <p>{t('stories.share.text')}</p>
+        <p><SignupButton lang={lang} href={forms.shareStory} label={t('stories.share.cta')} /></p>
+      </div>
+    </section>
+  )}
 
   <section class="container section">
     <ChannelCard lang={lang} />

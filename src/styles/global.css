@@ -698,6 +698,32 @@ a.card:hover {
   color: var(--color-primary);
 }
 
+/* The whole step card is clickable. */
+.journey--icons li {
+  position: relative;
+}
+
+.journey__link {
+  color: inherit;
+  text-decoration: none;
+}
+
+.journey__link::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+}
+
+.journey--icons li:hover,
+.journey--icons li:focus-within {
+  border-color: var(--color-primary);
+}
+
+.journey__link:hover,
+.journey__link:focus-visible {
+  text-decoration: underline;
+}
+
 /* Cards with an icon */
 .card__icon {
   display: inline-grid;

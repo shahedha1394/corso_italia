@@ -45,7 +45,15 @@ const items = await getActiveOpportunities();
             <p>{o.data.description[lang]}</p>
             <dl class="facts small">
               <dt>{t('opportunities.when')}</dt>
-              <dd><LocalTime date={o.data.start} lang={lang} /></dd>
+              <dd>
+                <LocalTime date={o.data.start} lang={lang} dateOnly />
+                {o.data.end && (
+                  <>
+                    {' – '}
+                    <LocalTime date={o.data.end} lang={lang} dateOnly />
+                  </>
+                )}
+              </dd>
               <dt>{t('opportunities.where')}</dt>
               <dd>{modes[o.data.mode][lang]}{o.data.city && ` · ${cities[o.data.city][lang]}`}</dd>
               {o.data.apply_deadline && (
@@ -64,11 +72,13 @@ const items = await getActiveOpportunities();
     )}
   </section>
 
-  <section class="container section">
-    <div class="card">
-      <h2>{t('opportunities.submit')}</h2>
-      <p>{t('opportunities.submitText')}</p>
-      <p><SignupButton lang={lang} href={forms.submitOpportunity} label={t('opportunities.submit')} /></p>
-    </div>
-  </section>
+  {forms.submitOpportunity && (
+    <section class="container section">
+      <div class="card">
+        <h2>{t('opportunities.submit')}</h2>
+        <p>{t('opportunities.submitText')}</p>
+        <p><SignupButton lang={lang} href={forms.submitOpportunity} label={t('opportunities.submit')} /></p>
+      </div>
+    </section>
+  )}
 </Base>
