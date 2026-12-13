@@ -36,7 +36,7 @@ const groups = (Object.keys(fundingTypes) as (keyof typeof fundingTypes)[])
       <h2>{fundingTypes[g.type][lang]}</h2>
       <div class="grid">
         {g.items.map((f) => (
-          <div class="card">
+          <div class="card" id={f.id}>
             {f.data.region && <span class="badge">{regions[f.data.region][lang]}</span>}
             <h3>{f.data.name[lang]}</h3>
             <p>{f.data.description[lang]}</p>
