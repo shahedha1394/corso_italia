@@ -15,12 +15,13 @@ const lang = Astro.params.lang as Lang;
 const t = useTranslations(lang);
 const [latestVideo] = await getVideos();
 
-const journey: { label: string; icon: IconName }[] = [
-  { label: t('home.journey.choose'), icon: 'search' },
-  { label: t('home.journey.apply'), icon: 'file-text' },
-  { label: t('home.journey.visa'), icon: 'stamp' },
-  { label: t('home.journey.arrive'), icon: 'plane-landing' },
-  { label: t('home.journey.settle'), icon: 'key-round' },
+// Each step links to the guide that covers it.
+const journey: { label: string; icon: IconName; href: string }[] = [
+  { label: t('home.journey.choose'), icon: 'search', href: path(lang, '/study/universities/') },
+  { label: t('home.journey.apply'), icon: 'file-text', href: path(lang, '/study/how-to-apply/') },
+  { label: t('home.journey.visa'), icon: 'stamp', href: path(lang, '/study/visa/') },
+  { label: t('home.journey.arrive'), icon: 'plane-landing', href: path(lang, '/living/first-weeks/') },
+  { label: t('home.journey.settle'), icon: 'key-round', href: path(lang, '/living/residence-permit/') },
 ];
 
 const sections: { href: string; title: string; text: string; icon: IconName }[] = [
@@ -62,7 +63,7 @@ const sections: { href: string; title: string; text: string; icon: IconName }[] 
       {journey.map((step) => (
         <li>
           <Icon name={step.icon} size={22} class="journey__icon" />
-          <span>{step.label}</span>
+          <a class="journey__link" href={step.href}>{step.label}</a>
         </li>
       ))}
     </ol>
