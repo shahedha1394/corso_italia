@@ -11,7 +11,7 @@ sources:
   - label: "جامعة سابينزا في روما: التقديم كطالب دولي (مثال)"
     url: https://www.uniroma1.it/en/pagina/applying-sapienza-international-student
   - label: "بوليتكنيكو ميلانو: المهارات اللغوية (مثال)"
-    url: https://www.polimi.it/en/prospective-students/how-to-apply/admission-to-laurea-programmes/engineering/language-skills
+    url: https://www.polimi.it/en/prospective-students/how-to-apply/admission-to-laurea-programmes/language-requirements
   - label: "جامعة بولونيا: اختبار اللغة الإيطالية وشهادتها (مثال)"
     url: https://www.unibo.it/en/study/enrolment-fees-and-other-procedures/language-requirement-for-programme-enrolment/italian-language-test-and-certificate-for-enrolment-in-a-degree-programme
   - label: "جامعة باليرمو: شروط القبول للطلاب الدوليين (مثال)"

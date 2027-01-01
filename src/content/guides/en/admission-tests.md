@@ -150,7 +150,7 @@ Private universities do not use IMAT or the filter semester. Each one has its ow
 - **Accepted tests for bachelor's programs:** the Bocconi online test, the SAT or the ACT. For law programs only, also the LSAT or the Bocconi online test – Law.
 - **Selection:** your test score counts for 55% and your grades in the last years of secondary school for 45%.
 - **Attempts:** up to 4 attempts at the Bocconi test for 2027/2028.
-- **2027/2028 dates for international applicants:** book the online test by 19 January 2027; the winter application round runs from 25 November 2026 to 26 January 2027.
+- **2027/2028 dates for international applicants:** book the online test by 19 January 2027; the winter application round runs from 25 November 2026 to 26 January 2027. Book at least 48 hours ahead: the last test date for the winter round is 21 January 2027.
 - Up to 50–55% of places in English-taught programs may be reserved for international applicants.
 
 <a id="masters"></a>
