@@ -150,7 +150,7 @@ Les universités privées n'utilisent ni l'IMAT ni le semestre filtre. Chacune a
 - **Tests acceptés pour les licences :** le test en ligne Bocconi, le SAT ou l'ACT. Pour les programmes de droit uniquement, aussi le LSAT ou le test en ligne Bocconi – Law.
 - **Sélection :** le score au test compte pour 55 % et les notes des dernières années du secondaire pour 45 %.
 - **Tentatives :** jusqu'à 4 tentatives au test Bocconi pour 2027/2028.
-- **Dates 2027/2028 pour les candidats internationaux :** réservez le test en ligne avant le 19 janvier 2027 ; la session de candidature d'hiver va du 25 novembre 2026 au 26 janvier 2027.
+- **Dates 2027/2028 pour les candidats internationaux :** réservez le test en ligne avant le 19 janvier 2027 ; la session de candidature d'hiver va du 25 novembre 2026 au 26 janvier 2027. Réservez au moins 48 heures à l'avance : la dernière date de test de la session d'hiver est le 21 janvier 2027.
 - Jusqu'à 50–55 % des places des programmes en anglais peuvent être réservées aux candidats internationaux.
 
 <a id="masters"></a>
