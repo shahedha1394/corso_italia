@@ -11,7 +11,7 @@ sources:
   - label: "Université Sapienza de Rome : postuler en tant qu'étudiant international (exemple)"
     url: https://www.uniroma1.it/en/pagina/applying-sapienza-international-student
   - label: "Politecnico di Milano : compétences linguistiques (exemple)"
-    url: https://www.polimi.it/en/prospective-students/how-to-apply/admission-to-laurea-programmes/engineering/language-skills
+    url: https://www.polimi.it/en/prospective-students/how-to-apply/admission-to-laurea-programmes/language-requirements
   - label: "Université de Bologne : test et certificat d'italien (exemple)"
     url: https://www.unibo.it/en/study/enrolment-fees-and-other-procedures/language-requirement-for-programme-enrolment/italian-language-test-and-certificate-for-enrolment-in-a-degree-programme
   - label: "Université de Palerme : conditions d'admission pour les étudiants internationaux (exemple)"
