@@ -31,7 +31,7 @@ sources:
   - label: "جامعة بادوفا: ضامن حقوق الطلاب (⁦Difensore civico⁩)"
     url: https://www.unipd.it/difensore-civico
   - label: "وزارة العمل: كيف تبلّغ عن التمييز (⁦UNAR⁩)"
-    url: https://lavoro.gov.it/en/node/16093
+    url: https://lavoro.gov.it/en/single-digital-gateway/equal-treatment/available-means-redress-against-work-discrimination
   - label: "محكمة الاستئناف في ميلانو: حد الدخل الجديد للمحامي على نفقة الدولة (2025)"
     url: https://ca-milano.giustizia.it/resources/cms/documents/NDS_36_2025_Aggiornamento_limiti_per_ammissione_patrocinio_signed_1.pdf
   - label: "⁦Money.it⁩: من يحق له طلب المحامي على نفقة الدولة"

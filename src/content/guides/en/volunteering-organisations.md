@@ -56,11 +56,11 @@ A youth association working on European mobility, non-formal education and digit
 A centre for contemporary culture in Sicily that produces theatre, dance, concerts, cinema, festivals and workshops.
 
 - **Programme:** European Solidarity Corps.
-- **Current place (checked 27 November 2026):** one year, from 11 February 2027 to 10 February 2028. Apply by **9 December 2026**.
+- **Last place:** one year, from 11 February 2027 to 10 February 2028. Applications closed on 9 December 2026 (checked 2 January 2027).
 - **Who can apply:** 18 to 30, living in Egypt, Jordan, Lebanon, Libya, Morocco, Palestine, Syria, Armenia, Azerbaijan or Georgia (and European countries). Algeria and Tunisia are not on the list.
 - **Tasks:** supporting cultural programming, education and social innovation activities.
 - **What is covered:** accommodation and meals, and travel costs are reimbursed.
-- **Apply:** [opportunity page](https://finderasmus.eu/projects/one-year-in-a-cultural-centre-in-catania), with the application form and the infopack.
+- **Follow:** [opportunity page](https://finderasmus.eu/projects/one-year-in-a-cultural-centre-in-catania) for the next call.
 
 ## SCI Italia (Servizio Civile Internazionale) – Rome
 
