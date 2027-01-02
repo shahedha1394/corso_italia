@@ -31,7 +31,7 @@ sources:
   - label: "University of Padova: student ombudsman (Difensore civico)"
     url: https://www.unipd.it/difensore-civico
   - label: "Ministry of Labour: how to report discrimination (UNAR)"
-    url: https://lavoro.gov.it/en/node/16093
+    url: https://lavoro.gov.it/en/single-digital-gateway/equal-treatment/available-means-redress-against-work-discrimination
   - label: "Court of Appeal of Milan: new income limit for state-funded legal aid (2025)"
     url: https://ca-milano.giustizia.it/resources/cms/documents/NDS_36_2025_Aggiornamento_limiti_per_ammissione_patrocinio_signed_1.pdf
   - label: "Money.it: who can ask for state-funded legal aid"

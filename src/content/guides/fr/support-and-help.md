@@ -31,7 +31,7 @@ sources:
   - label: "Université de Padoue : médiateur des étudiants (Difensore civico)"
     url: https://www.unipd.it/difensore-civico
   - label: "Ministère du Travail : signaler une discrimination (UNAR)"
-    url: https://lavoro.gov.it/en/node/16093
+    url: https://lavoro.gov.it/en/single-digital-gateway/equal-treatment/available-means-redress-against-work-discrimination
   - label: "Cour d'appel de Milan : nouveau plafond de revenu pour l'aide juridictionnelle (2025)"
     url: https://ca-milano.giustizia.it/resources/cms/documents/NDS_36_2025_Aggiornamento_limiti_per_ammissione_patrocinio_signed_1.pdf
   - label: "Money.it : qui peut demander l'aide juridictionnelle"

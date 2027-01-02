@@ -56,11 +56,11 @@ Une association de jeunesse qui travaille sur la mobilité européenne, l'éduca
 Un centre de culture contemporaine en Sicile qui produit du théâtre, de la danse, des concerts, du cinéma, des festivals et des ateliers.
 
 - **Programme :** Corps européen de solidarité.
-- **Place actuelle (vérifiée le 27 novembre 2026) :** un an, du 11 février 2027 au 10 février 2028. Date limite : **9 décembre 2026**.
+- **Dernière place :** un an, du 11 février 2027 au 10 février 2028. Les candidatures ont fermé le 9 décembre 2026 (vérifié le 2 janvier 2027).
 - **Qui peut postuler :** 18 à 30 ans, résidents d'Égypte, de Jordanie, du Liban, de Libye, du Maroc, de Palestine, de Syrie, d'Arménie, d'Azerbaïdjan ou de Géorgie (et des pays européens). L'Algérie et la Tunisie ne sont pas sur la liste.
 - **Tâches :** soutien à la programmation culturelle, à l'éducation et aux activités d'innovation sociale.
 - **Ce qui est pris en charge :** logement et repas ; les frais de voyage sont remboursés.
-- **Postuler :** [page de l'opportunité](https://finderasmus.eu/projects/one-year-in-a-cultural-centre-in-catania), avec le formulaire et l'infopack.
+- **Suivre :** [page de l'opportunité](https://finderasmus.eu/projects/one-year-in-a-cultural-centre-in-catania) pour le prochain appel.
 
 ## SCI Italia (Servizio Civile Internazionale) – Rome
 
