@@ -6,8 +6,8 @@ order: 40
 draft: false
 lastChecked: 2026-10-29
 sources:
-  - label: "Circulaire du MUR pour les étudiants internationaux, années universitaires 2026/2027 et 2027/2028 (copie publiée par l'Université de Ferrare)"
-    url: https://www.unife.it/it/internazionale/venire/iscriversi/informazioni/circolare_2026-2027_studenti_internazionali.pdf
+  - label: "Circulaire du MUR pour les étudiants internationaux, années universitaires 2026/2027 et 2027/2028 (copie en anglais publiée par l'Université de Trieste)"
+    url: https://portale.units.it/sites/default/files/2026-05/Circolare%202026-2027%20studenti_internazionali_EN_0.pdf
   - label: "Agenzia delle Entrate : enregistrer un contrat de location (brochure)"
     url: https://www.agenziaentrate.gov.it/portale/documents/20143/5629825/Brochure+RLI.pdf/0b668fa6-669f-6ea2-0e68-f98ab7753d4c
   - label: "Université de Bergame : modèle de déclaration d'hébergement (exemple)"

@@ -74,7 +74,7 @@ Who can apply, according to the 2026/2027 call:
 
 **What it pays (2026/2027 call):** €10,800 for 9 months (1 November to 31 July), paid in three instalments, plus health insurance for the grant period. Intensive Italian language courses (Italofonia): €3,600 for 3 months. Some universities also waive tuition fees for winners; ask yours. Regional taxes are always due.
 
-**When it opens:** the date changes every year and the window is short. The 2025/2026 call was published in April 2025 and closed on 16 May 2025. The 2026/2027 call was published in mid-March 2026 and closed on 26 March 2026, about two weeks later. The 2027/2028 call had not been announced when we last checked (13 December 2026).
+**When it opens:** the date changes every year and the window is short. The 2025/2026 call was published in April 2025 and closed on 16 May 2025. The 2026/2027 call was published in mid-March 2026 and closed on 26 March 2026, about two weeks later. The 2027/2028 call had not been announced when we last checked (2 January 2027).
 
 **Prepare now**, so you can apply within days of the announcement:
 

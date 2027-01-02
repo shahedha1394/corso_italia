@@ -6,8 +6,8 @@ order: 30
 draft: false
 lastChecked: 2026-10-29
 sources:
-  - label: "MUR circular for international students, academic years 2026/2027 and 2027/2028 (copy published by the University of Ferrara)"
-    url: https://www.unife.it/it/internazionale/venire/iscriversi/informazioni/circolare_2026-2027_studenti_internazionali.pdf
+  - label: "MUR circular for international students, academic years 2026/2027 and 2027/2028 (English copy published by the University of Trieste)"
+    url: https://portale.units.it/sites/default/files/2026-05/Circolare%202026-2027%20studenti_internazionali_EN_0.pdf
   - label: "Sapienza University of Rome: applying as an international student (example)"
     url: https://www.uniroma1.it/en/pagina/applying-sapienza-international-student
   - label: "Politecnico di Milano: language skills (example)"

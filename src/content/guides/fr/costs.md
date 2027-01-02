@@ -6,8 +6,8 @@ order: 15
 draft: false
 lastChecked: 2026-10-29
 sources:
-  - label: "Circulaire du MUR pour les étudiants internationaux, année universitaire 2026/2027 (copie publiée par l'Université de Ferrare)"
-    url: https://www.unife.it/it/internazionale/venire/iscriversi/informazioni/circolare_2026-2027_studenti_internazionali.pdf
+  - label: "Circulaire du MUR pour les étudiants internationaux, année universitaire 2026/2027 (copie en anglais publiée par l'Université de Trieste)"
+    url: https://portale.units.it/sites/default/files/2026-05/Circolare%202026-2027%20studenti_internazionali_EN_0.pdf
   - label: "Université de la Tuscia : frais et contributions 2026/2027"
     url: https://www.unitus.it/wp-content/uploads/2026/07/ALL.A_DISCIPLINA-TASSE-E-CONTRIBUTI-A.A.-2026-2027_POST-SEDUTA.rev-aa_18.6.2026-2.pdf
   - label: "Université de Turin : frais pour les étudiants internationaux"

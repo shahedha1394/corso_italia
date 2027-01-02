@@ -45,7 +45,7 @@ These Italian organisations host international volunteers and have accepted volu
 A youth association working on European mobility, non-formal education and digital communication.
 
 - **Programme:** European Solidarity Corps.
-- **Current place (checked 27 November 2026):** digital communication and non-formal education, 24 weeks between June 2026 and December 2027, no application deadline.
+- **Current place (checked 1 January 2027):** digital communication and non-formal education, 24 weeks between June 2026 and December 2027, no application deadline.
 - **Who can apply:** 18 to 30, living in Algeria, Egypt, Jordan, Lebanon, Libya, Morocco, Palestine, Syria or Tunisia (and many European countries).
 - **Tasks:** social media, videos, photos and blog posts for European projects.
 - **What is covered:** a shared room with a volunteer of the same gender, a monthly food allowance and a bus pass for Bologna.
@@ -67,7 +67,7 @@ A centre for contemporary culture in Sicily that produces theatre, dance, concer
 The Italian branch of Service Civil International, one of the oldest volunteering movements, present in almost 100 countries.
 
 - **Programmes:** long-term European Solidarity Corps places in Rome, and international workcamps of 7 days to 3 weeks.
-- **Current places:** none open on 27 November 2026. The last calls closed in July and August 2026.
+- **Current places:** none open on 1 January 2027. The last calls closed in July and August 2026.
 - **Who could apply:** some past calls accepted volunteers from Palestine.
 - **What past calls covered:** accommodation in a shared flat, €350 a month of pocket money, visa costs up to €100 and travel under the programme's rules.
 - **Language:** good English; Italian is a plus.
@@ -96,7 +96,7 @@ A non-profit association working on international voluntary service since 1992. 
 An association working with young people in the rural Sabina area, about 40 km from Rome.
 
 - **Programme:** European Solidarity Corps, short and long-term places in the countryside.
-- **Current place (checked 27 November 2026):** Leave a Mark, 8 to 23 February 2027, apply as soon as possible.
+- **Current place (checked 2 January 2027):** Leave a Mark, 8 to 23 February 2027, apply as soon as possible.
 - **Who can apply:** 18 to 30, living in Georgia, Moldova, the Western Balkans or the EU. It does not accept Arab countries.
 - **Tasks:** outdoor manual work, such as building and marking mountain trails.
 - **What is covered:** accommodation and meals, and travel costs are reimbursed.

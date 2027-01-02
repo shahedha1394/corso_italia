@@ -111,7 +111,7 @@ Le TOLC (*Test OnLine CISIA*) est le test le plus courant pour les licences des 
 - **Lieu :** à l'université (TOLC@UNI) ou depuis chez vous avec surveillance en ligne (TOLC@CASA). Tous les programmes n'acceptent pas le TOLC@CASA.
 - **Validité :** votre résultat vaut pour tous les programmes qui utilisent le même TOLC, au moins pour l'année civile du test.
 - Passer le test **ne vous inscrit pas**. Vous devez aussi postuler auprès de l'université.
-- Réservation sur [testcisia.it](https://testcisia.it/). Les dates 2027 n'étaient pas encore publiées au 29 octobre 2026.
+- Réservation sur [testcisia.it](https://testcisia.it/). Les dates 2027 et le tarif 2027 n'étaient pas encore publiés au 2 janvier 2027.
 
 <a id="cent-s"></a>
 
@@ -139,7 +139,7 @@ Les universités privées n'utilisent ni l'IMAT ni le semestre filtre. Chacune a
 | San Raffaele (Milan) | Italien et anglais | 60 questions en 60 min (sciences uniquement), depuis chez soi, deux sessions | 200 à 300 € | 20 190 à 20 690 € |
 | UniCamillus (Rome, Venise, Cefalù) | Italien et anglais | 60 questions en 60 min (logique, sciences, thèmes humanitaires), depuis chez soi | 180 € | 16 500 € en italien / 21 000 € en anglais |
 
-- Attendu pour 2027/2028 : appel du Campus Bio-Medico fin octobre 2026 avec le test mi-février ; appel d'Humanitas entre octobre et novembre ; appels de la Cattolica et de San Raffaele fin janvier.
+- 2027/2028 (vérifié le 2 janvier 2027) : les candidatures à Humanitas sont ouvertes, avec des tests les 18–19 mars et 8–9 avril 2027. Médecine en anglais à la Cattolica : candidature avant le 17 février 2027, test le 17 mars 2027. Les appels du Campus Bio-Medico et de San Raffaele n'étaient pas encore sur leurs pages officielles ; vérifiez-les à partir de janvier.
 - Le premier versement après l'admission n'est en général **pas remboursable** (entre 2 500 et 7 500 €). Comparez toutes vos dates avant de payer.
 - Autres universités privées avec médecine : LUM (Bari), Link Campus, Università Europea di Roma, Kore (Enna).
 

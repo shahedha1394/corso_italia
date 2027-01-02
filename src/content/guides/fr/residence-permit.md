@@ -6,8 +6,8 @@ order: 20
 draft: false
 lastChecked: 2026-10-29
 sources:
-  - label: "Circulaire du MUR pour les étudiants internationaux, années universitaires 2026/2027 et 2027/2028 (copie publiée par l'Université de Ferrare)"
-    url: https://www.unife.it/it/internazionale/venire/iscriversi/informazioni/circolare_2026-2027_studenti_internazionali.pdf
+  - label: "Circulaire du MUR pour les étudiants internationaux, années universitaires 2026/2027 et 2027/2028 (copie en anglais publiée par l'Université de Trieste)"
+    url: https://portale.units.it/sites/default/files/2026-05/Circolare%202026-2027%20studenti_internazionali_EN_0.pdf
   - label: "Université de Pise : titre de séjour pour les étudiants"
     url: https://www.unipi.it/ateneo/rapporti-internazionali/info-e-servizi-di-accoglienza/ingresso-e-soggiorno-cittadini-extra-ue/permesso-per-studio/
   - label: "Université Sapienza de Rome : titre de séjour pour études"
