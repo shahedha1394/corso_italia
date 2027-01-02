@@ -45,7 +45,7 @@ Ces organisations italiennes accueillent des volontaires internationaux et ont a
 Une association de jeunesse qui travaille sur la mobilité européenne, l'éducation non formelle et la communication numérique.
 
 - **Programme :** Corps européen de solidarité.
-- **Place actuelle (vérifiée le 27 novembre 2026) :** communication numérique et éducation non formelle, 24 semaines entre juin 2026 et décembre 2027, sans date limite.
+- **Place actuelle (vérifiée le 1er janvier 2027) :** communication numérique et éducation non formelle, 24 semaines entre juin 2026 et décembre 2027, sans date limite.
 - **Qui peut postuler :** 18 à 30 ans, résidents d'Algérie, d'Égypte, de Jordanie, du Liban, de Libye, du Maroc, de Palestine, de Syrie ou de Tunisie (et de nombreux pays européens).
 - **Tâches :** réseaux sociaux, vidéos, photos et articles pour des projets européens.
 - **Ce qui est pris en charge :** une chambre partagée avec un volontaire du même sexe, une allocation mensuelle de nourriture et un abonnement de bus à Bologne.
@@ -67,7 +67,7 @@ Un centre de culture contemporaine en Sicile qui produit du théâtre, de la dan
 La branche italienne du Service Civil International, l'un des plus anciens mouvements de volontariat, présent dans près de 100 pays.
 
 - **Programmes :** places longues du Corps européen de solidarité à Rome, et chantiers internationaux de 7 jours à 3 semaines.
-- **Places actuelles :** aucune ouverte au 27 novembre 2026. Les derniers appels ont fermé en juillet et août 2026.
+- **Places actuelles :** aucune ouverte au 1er janvier 2027. Les derniers appels ont fermé en juillet et août 2026.
 - **Qui pouvait postuler :** certains appels passés acceptaient des volontaires de Palestine.
 - **Ce que couvraient les appels passés :** logement en appartement partagé, 350 € par mois d'argent de poche, frais de visa jusqu'à 100 € et voyage selon les règles du programme.
 - **Langue :** bon anglais ; l'italien est un plus.
@@ -96,7 +96,7 @@ Une association à but non lucratif active dans le volontariat international dep
 Une association qui travaille avec les jeunes dans la région rurale de la Sabine, à environ 40 km de Rome.
 
 - **Programme :** Corps européen de solidarité, places courtes et longues à la campagne.
-- **Place actuelle (vérifiée le 27 novembre 2026) :** Leave a Mark, du 8 au 23 février 2027, postuler dès que possible.
+- **Place actuelle (vérifiée le 2 janvier 2027) :** Leave a Mark, du 8 au 23 février 2027, postuler dès que possible.
 - **Qui peut postuler :** 18 à 30 ans, résidents de Géorgie, de Moldavie, des Balkans occidentaux ou de l'UE. Les pays arabes ne sont pas acceptés.
 - **Tâches :** travail manuel en plein air, comme la création et le balisage de sentiers de montagne.
 - **Ce qui est pris en charge :** logement et repas ; les frais de voyage sont remboursés.

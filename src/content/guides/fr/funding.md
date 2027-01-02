@@ -74,7 +74,7 @@ Qui peut postuler, selon l'appel 2026/2027 :
 
 **Montant (appel 2026/2027) :** 10 800 € pour 9 mois (du 1er novembre au 31 juillet), versés en trois fois, avec une assurance santé pendant la bourse. Cours intensifs de langue italienne (Italofonia) : 3 600 € pour 3 mois. Certaines universités exonèrent aussi les lauréats des frais d'inscription ; renseignez-vous. La taxe régionale reste toujours due.
 
-**Quand l'appel ouvre :** la date change chaque année et la fenêtre est courte. L'appel 2025/2026 a été publié en avril 2025 et clôturé le 16 mai 2025. L'appel 2026/2027 a été publié mi-mars 2026 et clôturé le 26 mars 2026, environ deux semaines plus tard. L'appel 2027/2028 n'était pas encore annoncé lors de notre dernière vérification (13 décembre 2026).
+**Quand l'appel ouvre :** la date change chaque année et la fenêtre est courte. L'appel 2025/2026 a été publié en avril 2025 et clôturé le 16 mai 2025. L'appel 2026/2027 a été publié mi-mars 2026 et clôturé le 26 mars 2026, environ deux semaines plus tard. L'appel 2027/2028 n'était pas encore annoncé lors de notre dernière vérification (2 janvier 2027).
 
 **Préparez-vous dès maintenant** pour pouvoir postuler quelques jours après l'annonce :
 

@@ -6,8 +6,8 @@ order: 40
 draft: false
 lastChecked: 2026-10-29
 sources:
-  - label: "تعميم وزارة الجامعات (⁦MUR⁩) للطلاب الدوليين، العامان الدراسيان 2026/2027 و2027/2028 (نسخة منشورة على موقع جامعة فيرارا)"
-    url: https://www.unife.it/it/internazionale/venire/iscriversi/informazioni/circolare_2026-2027_studenti_internazionali.pdf
+  - label: "تعميم وزارة الجامعات (⁦MUR⁩) للطلاب الدوليين، العامان الدراسيان 2026/2027 و2027/2028 (نسخة بالإنجليزية منشورة على موقع جامعة تريستي)"
+    url: https://portale.units.it/sites/default/files/2026-05/Circolare%202026-2027%20studenti_internazionali_EN_0.pdf
   - label: "تأشيرة إلى إيطاليا (وزارة الخارجية الإيطالية)"
     url: https://vistoperitalia.esteri.it
   - label: "السفارة الإيطالية في مينسك: وثائق تأشيرة الدراسة من نوع ⁦D⁩ (مثال من عام 2025/2026، تغيّرت فيه المبالغ والمواعيد)"

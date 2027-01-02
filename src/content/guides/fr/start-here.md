@@ -8,8 +8,8 @@ lastChecked: 2026-11-03
 sources:
   - label: "Universitaly (portail officiel de préinscription)"
     url: https://www.universitaly.it
-  - label: "Circulaire du ministère de l'Université et de la Recherche (MUR) pour les étudiants internationaux, 2026/2027 et 2027/2028 (copie publiée par l'Université de Ferrare)"
-    url: https://www.unife.it/it/internazionale/venire/iscriversi/informazioni/circolare_2026-2027_studenti_internazionali.pdf
+  - label: "Circulaire du ministère de l'Université et de la Recherche (MUR) pour les étudiants internationaux, 2026/2027 et 2027/2028 (copie en anglais publiée par l'Université de Trieste)"
+    url: https://portale.units.it/sites/default/files/2026-05/Circolare%202026-2027%20studenti_internazionali_EN_0.pdf
   - label: "Study in Italy (ministère des Affaires étrangères)"
     url: https://studyinitaly.esteri.it
   - label: "CIMEA"
